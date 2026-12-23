@@ -1,6 +1,6 @@
 # AM27 Music
 
-面向 iPad Pro（M1 / arm64e）、iPadOS 16.4.1、Dopamine rootless 的 Apple Music 改造插件，使用 Theos + Objective-C 编写。
+面向 低系统iPad 、Dopamine rootless 的 Apple Music 改造插件，使用 Theos + Objective-C 编写。
 
 ![Platform](https://img.shields.io/badge/platform-iPadOS%2016.4.1%20%7C%20Dopamine%20rootless-blue)
 ![Language](https://img.shields.io/badge/language-Objective--C-lightgrey)
