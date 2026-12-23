@@ -24,14 +24,13 @@
 
 ## 兼容性
 
-- 设备：iPad Pro 2021（M1，arm64e）
-- 系统：iPadOS 16.4.1（rootless）
-- 越狱：Dopamine（无根越狱）
-- 目标 App：`com.apple.Music`（Apple Music）
-- 架构：`arm64e` / `arm64`
+- 已验证环境：iPad Pro 2021（M1，arm64e）/ iPadOS 16.4.1 / Dopamine rootless / Apple Music
+- 最低编译部署目标：iOS / iPadOS 16.0
+- 支持架构：`arm64e` / `arm64`
+- 越狱方式：rootless（安装路径为 `/var/jb`，如 Dopamine）
+- 目标 App：`com.apple.Music`
 
-> 仅在上述环境验证过；其他 iPadOS 版本、越狱环境或 Apple Music 版本可能需要额外适配。
-
+> 说明：项目最低部署目标为 iPadOS 16.0，并在运行时对私有类和方法做存在性检查与异常回退；但目前在 iPadOS 16.4.1 以外的系统版本（包括其他 iPadOS 16.x、17.x及更高版本）尚未逐版本实机验证。由于 Apple Music 的私有界面实现会随系统版本变化，部分功能在不同版本上可能失效或需要适配，无法保证“iPadOS 16 以上所有版本完全兼容”。
 ## 安装
 
 从 [packages](packages/) 下载当前版本 `.deb`（发行版也会通过 GitHub Releases 发布），然后选择任一方式安装：
