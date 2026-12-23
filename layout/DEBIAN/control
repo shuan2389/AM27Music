@@ -1,0 +1,9 @@
+Package: com.am27.music
+Name: AM27 Music
+Version: 0.9.35
+Architecture: iphoneos-arm64
+Description: AM27 Music tweak v0.9.35 (M1-M8 hotfix, sidebar transition polish: split-view trailing gap filled with page base colour during sidebar expand, post-resize settle dissolve hides UISplitViewController's delayed hero/header reflow, resize detection moved before nav mask claim so resize hold is active on the first shrinking layout; all v0.9.20-v0.9.34 fixes kept intact): unifies the nav-bar frosted-mask logic across artist, album and playlist pages, restores the real native frosted background whenever the mask returns, enforces blue controls globally including cover transitions, and replaces the old frosted-card sliders with an iPadOS 26-style Liquid Glass floating mini-player bar (UIKit simulation: 92% width max 640, 64/72pt height, 32pt continuous corner, blur/tint/highlight/gradient border/shadows, custom artwork/text/controls/progress, spring swipe-up, crossfade artwork); values centralised in AM27LiquidGlassConfig.h, uses hero-relative width checks for inset album/playlist covers, keeps Back/More/star buttons because navigation appearance is never overwritten, and protects artist header/artwork/video containers, plus seamless transition placeholder, smooth resize/back adaptation, BFS hero artwork catalog for 160px first-paint colour, plus stable artwork-id colour cache, cell backgroundConfiguration/dequeue clearing, blue accent, glass/tinted surfaces, artwork-derived page backdrops, pinned items, Apple artist wordmark, landscape player/lyrics, queue polish, hi-res artwork, settings panel and safe fallback on iPadOS 16.4.1.
+Maintainer: AM27 Dev <am27@local>
+Author: AM27 Dev <am27@local>
+Section: Tweaks
+Depends: firmware (>= 16.0)

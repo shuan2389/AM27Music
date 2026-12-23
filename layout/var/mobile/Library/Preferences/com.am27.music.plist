@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- 总开关：false 时完全不 hook，等同未安装 -->
+    <key>Enabled</key>
+    <true/>
+    <!-- 安全模式：true 时不注册任何 hook（排查崩溃用） -->
+    <key>SafeMode</key>
+    <false/>
+    <!-- M1 功能：蓝强调色（Window / 侧边栏 / 迷你播放器 / 正在播放 / 导航栏） -->
+    <key>AccentBlue</key>
+    <true/>
+    <!-- M1 功能：外观材质开关（PaletteContainerView / MiniPlayer / NavigationBar） -->
+    <key>AppearanceEnabled</key>
+    <true/>
+    <!-- 外观样式：glass = 半透明（系统毛玻璃）；tint = 着色（不透明蓝调底色） -->
+    <key>AppearanceStyle</key>
+    <string>glass</string>
+    <!-- M2 功能：专辑/歌单/艺人/资料库页整页封面取色背景 -->
+    <key>CoverBackground</key>
+    <true/>
+    <!-- M3 功能：置顶按钮 + 置顶栏 -->
+    <key>PinnedEnabled</key>
+    <true/>
+    <!-- M4 功能：艺人页原生歌手名字 Logo -->
+    <key>ArtistPageEnabled</key>
+    <true/>
+    <!-- M5/M7 功能：横屏播放页与歌词融合（iOS 27.3 风格） -->
+    <key>LyricsLandscapeEnabled</key>
+    <true/>
+    <!-- v0.9.20：已回退原生毛玻璃底栏，液态玻璃悬浮底栏关闭 -->
+    <key>LiquidBarEnabled</key>
+    <false/>
+    <!-- M8：以上开关也会同步显示在系统「设置 → AM27 Music」中，修改后回音乐 App 即时生效 -->
+</dict>
+</plist>

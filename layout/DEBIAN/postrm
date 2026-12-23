@@ -1,0 +1,15 @@
+#!/bin/sh
+# AM27 Music: remove pinned-items store on uninstall/purge (zero residue outside the original app).
+case "$1" in
+    remove|purge)
+        rm -f /var/jb/var/mobile/Library/Preferences/com.am27.music.pins.plist
+        rm -f /var/mobile/Library/Preferences/com.am27.music.pins.plist
+        rm -f /var/jb/var/mobile/Library/Preferences/com.am27.music.covercolors.plist
+        rm -f /var/mobile/Library/Preferences/com.am27.music.covercolors.plist
+        if [ "$1" = "purge" ]; then
+            rm -f /var/jb/var/mobile/Library/Preferences/com.am27.music.plist
+            rm -f /var/mobile/Library/Preferences/com.am27.music.plist
+        fi
+        ;;
+esac
+exit 0

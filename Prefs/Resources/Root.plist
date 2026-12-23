@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>title</key>
+    <string>AM27 Music</string>
+    <key>items</key>
+    <array>
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>主开关</string>
+            <key>footerText</key>
+            <string>关闭「启用插件」或开启「安全模式」后，回到音乐 App 会立即恢复原生界面；若要彻底停止所有 hook，修改后请强杀音乐 App 再重开。</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>启用插件</string>
+            <key>key</key>
+            <string>Enabled</string>
+            <key>default</key>
+            <true/>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>安全模式（不安装 hook）</string>
+            <key>key</key>
+            <string>SafeMode</string>
+            <key>default</key>
+            <false/>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>主题与外观</string>
+            <key>footerText</key>
+            <string>对应 M1：选中强调色与半透明/着色材质。外观样式支持系统毛玻璃或蓝调不透明底色。</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>蓝色强调色</string>
+            <key>key</key>
+            <string>AccentBlue</string>
+            <key>default</key>
+            <true/>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>毛玻璃 / 着色外观</string>
+            <key>key</key>
+            <string>AppearanceEnabled</string>
+            <key>default</key>
+            <true/>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSListItemsCell</string>
+            <key>label</key>
+            <string>外观样式</string>
+            <key>key</key>
+            <string>AppearanceStyle</string>
+            <key>values</key>
+            <array>
+                <string>glass</string>
+                <string>tint</string>
+            </array>
+            <key>titles</key>
+            <array>
+                <string>半透明毛玻璃</string>
+                <string>着色底色</string>
+            </array>
+            <key>default</key>
+            <string>glass</string>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>页面背景</string>
+            <key>footerText</key>
+            <string>对应 M2：专辑 / 歌单 / 目录艺人 / 资料库 / 最近添加页面使用当前封面生成取色背景。</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>封面取色背景</string>
+            <key>key</key>
+            <string>CoverBackground</string>
+            <key>default</key>
+            <true/>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>功能开关</string>
+            <key>footerText</key>
+            <string>M3 置顶胶囊 / M4 艺人页名字 Logo / M5–M7 横屏播放页与歌词融合。关闭后对应改造自动恢复原生界面。</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>置顶按钮与置顶栏</string>
+            <key>key</key>
+            <string>PinnedEnabled</string>
+            <key>default</key>
+            <true/>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>艺人页名字 Logo</string>
+            <key>key</key>
+            <string>ArtistPageEnabled</string>
+            <key>default</key>
+            <true/>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSSwitchCell</string>
+            <key>label</key>
+            <string>横屏播放页与歌词融合</string>
+            <key>key</key>
+            <string>LyricsLandscapeEnabled</string>
+            <key>default</key>
+            <true/>
+        </dict>
+
+        <dict>
+            <key>cell</key>
+            <string>PSGroupCell</string>
+            <key>label</key>
+            <string>维护</string>
+            <key>footerText</key>
+            <string>AM27 Music v0.9.35（M8）· 设置保存到 /var/jb/var/mobile/Library/Preferences/com.am27.music.plist，修改后回到音乐 App 即时生效。卸载包装包即还原原生界面。</string>
+        </dict>
+        <dict>
+            <key>cell</key>
+            <string>PSButtonCell</string>
+            <key>label</key>
+            <string>恢复默认设置</string>
+            <key>action</key>
+            <string>resetSettings</string>
+            <key>isDestructive</key>
+            <false/>
+        </dict>
+    </array>
+</dict>
+</plist>

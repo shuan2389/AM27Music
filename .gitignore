@@ -1,0 +1,25 @@
+# Build output
+.theos/
+*.o
+*.dylib
+*.a
+*.deb
+packages/*
+!packages/com.am27.music_0.9.35_iphoneos-arm64.deb
+layout/Library/PreferenceBundles/
+
+# Local working backups
+*.bak*
+.layout_backups/
+.source_backups/
+
+# Editor / OS files
+.DS_Store
+._*
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Logs
+*.log
